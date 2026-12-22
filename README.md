@@ -2,6 +2,8 @@
 
 ChemView is a NEXUS 2.0 operator HMI for a simulated chemical mixing vessel, built to exercise industrial-automation UI patterns, safety-rule logic and numerical model validation in one Next.js app.
 
+**[Case study](https://senanur-cetin.vercel.app/projects/chemview)** by [Senanur Çetin](https://senanur-cetin.vercel.app/).
+
 ## Key results
 
 - **Six seeded synthetic experiments** and a model benchmark comparing **four computed observables** against continuous-time analytical reference solutions ([scientific validation](docs/science-validation.md)).
