@@ -17,7 +17,7 @@ Screenshots below come from the **actual running Playwright demo**, not Figma mo
 
 ![Synthetic engineering instrumentation and benchmark comparison](assets/chemview-engineering-evidence.png)
 
-**Screenshot provenance:** The four checked-in PNGs are Chromium Playwright captures from a local `npm run test:e2e` run on 2026-12-30, taken from the production build of the NEXUSENA rename branch; all browser tests passed in that run. They replace the captures from [GitHub Actions run 39606570852](https://github.com/senanurcetin/ChemView/actions/runs/39606570852), which showed the previous brand name. The rename changed the brand text and logo only.
+**Screenshot provenance:** The four checked-in PNGs are Chromium Playwright captures from a local `npm run test:e2e` run on 2026-12-30, taken from the production build of the NEXUSENA rename branch; all browser tests passed in that run. They replace the captures from [GitHub Actions run 39606570852](https://github.com/senanurcetin/ChemView/actions/runs/39606570852), which showed the previous brand name. The same browser tests also passed in [GitHub Actions run 52757527963](https://github.com/senanurcetin/ChemView/actions/runs/52757527963), which stored its own set as artifact `chemview-hmi-design-captures` (ID `18244215815`); the checked-in files were not compared with that set. The rename changed the brand text and logo only.
 
 The three workstation screenshots are **full-page** (their height may exceed the viewport); the engineering-evidence image is a **focused 1440×900 viewport**. Neither Figma mockups nor synthetic image-generation outputs are used as browser verification. The reviewed image content is pinned by SHA-256 in `scripts/check-docs.mjs`.
 
