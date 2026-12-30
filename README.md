@@ -1,6 +1,6 @@
 # ChemView — Chemical Mixing HMI & Synthetic Digital Twin
 
-ChemView is a NEXUS 2.0 operator HMI for a simulated chemical mixing vessel, built to exercise industrial-automation UI patterns, safety-rule logic and numerical model validation in one Next.js app.
+ChemView is a NEXUSENA 2.0 operator HMI for a simulated chemical mixing vessel, built to exercise industrial-automation UI patterns, safety-rule logic and numerical model validation in one Next.js app.
 
 **[Case study](https://senanur-cetin.vercel.app/projects/chemview)** by [Senanur Çetin](https://senanur-cetin.vercel.app/).
 
@@ -10,9 +10,9 @@ ChemView is a NEXUS 2.0 operator HMI for a simulated chemical mixing vessel, bui
 - **One-second server-side simulation loop** with validated SSE telemetry; the UI flags data as stale after **6 seconds** without a new sample.
 - Runs with no AI key, Firestore credentials, PLC or Modbus hardware.
 
-![ChemView HMI by NEXUS — mixing vessel, expanded P&ID, model benchmarks and operator controls](docs/assets/chemview-dashboard.png)
+![ChemView HMI by NEXUSENA — mixing vessel, expanded P&ID, model benchmarks and operator controls](docs/assets/chemview-dashboard.png)
 
-**[Architecture](docs/architecture.md)** · **[Scientific validation](docs/science-validation.md)** · **[NEXUS 2.0 design and visual QA](docs/design-qa.md)** · **[Verification and CI](docs/integration-verification.md)** · **[Security](SECURITY.md)**
+**[Architecture](docs/architecture.md)** · **[Scientific validation](docs/science-validation.md)** · **[NEXUSENA 2.0 design and visual QA](docs/design-qa.md)** · **[Verification and CI](docs/integration-verification.md)** · **[Security](SECURITY.md)**
 
 ## Quick start
 
@@ -41,7 +41,7 @@ npm run test:e2e       # requires Playwright Chromium
 ## Features
 
 - **Server-owned process simulation:** synthetic energy balance, tank discharge, motor response and pH observation, driven by deterministic seeded experiments.
-- **Operator-focused HMI:** official NEXUS logo and midnight/cyan/blue/lavender palette, simulated P&ID, time-series plots, Modbus traffic traces, diagnostics and context-aware controls. E-STOP red and thermal-warning orange are reserved for their semantic meaning.
+- **Operator-focused HMI:** official NEXUSENA logo and midnight/cyan/blue/lavender palette, simulated P&ID, time-series plots, Modbus traffic traces, diagnostics and context-aware controls. E-STOP red and thermal-warning orange are reserved for their semantic meaning.
 - **Safety-rule simulation:** mixer/discharge interlocks, minimum heater level, unconditional latched E-STOP, authenticated reset where configured and deterministic alarms.
 - **Telemetry handling:** validated SSE messages, session UUIDs, duplicate/out-of-order rejection, last-known-value warnings and per-session telemetry, alarm and audit histories.
 - **Optional AI explanations:** Gemini/Genkit can comment on deterministic alarms but cannot make, delay or veto interlock decisions.
@@ -80,7 +80,7 @@ Without `OPERATOR_TOKEN`, command/scenario endpoints accept unauthenticated simu
 src/
   app/                         Next.js pages, REST/SSE routes and API tests
   components/
-    chemical-mixing/           NEXUS 2.0 HMI and engineering instrumentation
+    chemical-mixing/           NEXUSENA 2.0 HMI and engineering instrumentation
     ui/                        Shared accessible UI components
   hooks/                       Telemetry and operator-control synchronization
   lib/                         Data validation, scientific benchmarks, utilities
@@ -91,10 +91,10 @@ e2e/                           Playwright operator and visual regression tests
 docs/
   architecture.md              Runtime architecture, interfaces and invariants
   science-validation.md        Equations and scientific limits
-  design-qa.md                 NEXUS identity, image sources and UI validation
+  design-qa.md                 NEXUSENA identity, image sources and UI validation
   integration-verification.md  Acceptance criteria and CI
   assets/                      Four SHA-256-pinned HMI screenshots
-public/                         Official NEXUS logo
+public/                         Official NEXUSENA logo
 scripts/                        Documentation/image-integrity automation
 .github/                        CI and opt-in Copilot engineering tools
 .circleci/                       Independent read-only quality checks

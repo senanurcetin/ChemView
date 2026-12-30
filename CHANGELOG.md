@@ -2,11 +2,15 @@
 
 This log records meaningful engineering-demo milestones, **not commercial product releases**. Git history and merged PRs remain the detailed audit trail.
 
+## 2026-12-30 — NEXUSENA brand name
+
+- Renamed the brand from NEXUS to NEXUSENA in the HMI, logo, metadata and documentation, and replaced the four HMI screenshots with new browser captures.
+
 ## 2026-10-26 — Repository and documentation curation
 
 - Kept the existing feature-based Next.js and server simulation layout; clarified ownership of optional Firebase Studio, Copilot and CI tooling in the README.
 - Retired the redundant `docs/hiring-summary.md` reviewer brief, preserving its reference paths and engineering evidence through the README and canonical documents.
-- Consolidated historical CI notes into a single tested-commit baseline and refreshed NEXUS screenshot provenance without replacing the verified PNG assets.
+- Consolidated historical CI notes into a single tested-commit baseline and refreshed NEXUSENA screenshot provenance without replacing the verified PNG assets.
 - Strengthened `npm run docs:check` to enforce the documentation entry point, reject known obsolete documents and detect unreviewed images; updated contributing rules to prevent duplication.
 
 ## 2026-10-21 — Final repository and dependency maintenance
@@ -17,16 +21,16 @@ This log records meaningful engineering-demo milestones, **not commercial produc
 - Strengthened documentation verification with SHA-256 fingerprints of the four CI-provenance Playwright images.
 - Residual package advisories remain under [security issue #16](https://github.com/senanurcetin/ChemView/issues/16); an audit node count is not proof of an exploitable path.
 
-## 2026-10-21 — NEXUS 2.0 industrial HMI design
+## 2026-10-21 — NEXUSENA 2.0 industrial HMI design
 
-- Applied the approved Drive `Logo/NEXUS_Identity_2_0` identity to the **existing** ChemView frontend without replacing the official logo ([PR #21](https://github.com/senanurcetin/ChemView/pull/21)).
+- Applied the approved brand identity from the Drive `Logo` folder to the **existing** ChemView frontend without replacing the official logo ([PR #21](https://github.com/senanurcetin/ChemView/pull/21)).
 - Reworked the workstation, reactor, P&ID, operator panels, charts, event history, laboratory and numerical-verification area using the approved midnight, depth, cyan, blue, lavender, violet and silver palette.
 - Kept red E-STOP/fault and orange heater/thermal warning semantics separate from the brand gradients; no simulated safety behavior changed.
 - Added exact design-token and E-STOP Playwright checks and refreshed four images from real responsive-browser runs.
 
 ## 2026-10-21 — Scientific benchmark and dependency hardening
 
-- Added inspectable continuous-time reference comparisons for passive cooling, constant-power heating, free discharge and manual motor response in the NEXUS HMI ([PR #17](https://github.com/senanurcetin/ChemView/pull/17)).
+- Added inspectable continuous-time reference comparisons for passive cooling, constant-power heating, free discharge and manual motor response in the NEXUSENA HMI ([PR #17](https://github.com/senanurcetin/ChemView/pull/17)).
 - Tested numerical differences with reproducible unit tests and an accessible Playwright HMI check. This is model verification, not process-data validation.
 - Pinned patched `handlebars@4.7.10` and `websocket-driver@0.7.5` transitively; regenerated the lockfile with npm ([PR #18](https://github.com/senanurcetin/ChemView/pull/18)).
 - Patch-audit evidence: zero critical _production_ package advisories; remaining high/moderate production and critical development-tool findings are tracked in [security issue #16](https://github.com/senanurcetin/ChemView/issues/16). This is not an assurance of zero vulnerabilities.
@@ -35,7 +39,7 @@ This log records meaningful engineering-demo milestones, **not commercial produc
 ## 2026-10-18–20 — Reproducible synthetic reactor and operator HMI
 
 - Added seeded baseline, heating, drainage, out-of-range pH, sensor-bias and simulated Modbus timeout scenarios, plus synthetic physical model equations and acceptance tests.
-- Added responsive NEXUS-branded HMI, simulated instrumentation diagram, telemetry staleness indicator, run-scoped alarm/audit history and visual capture checks.
+- Added responsive NEXUSENA-branded HMI, simulated instrumentation diagram, telemetry staleness indicator, run-scoped alarm/audit history and visual capture checks.
 - Expanded deterministic interlocks, E-STOP ordering, concurrent-control preconditions, delayed-response suppression and cross-session SSE validation.
 
 ## Earlier foundation — Server-side mixing digital twin prototype

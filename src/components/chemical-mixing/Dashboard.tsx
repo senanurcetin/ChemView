@@ -179,14 +179,14 @@ export function Dashboard() {
   const ageLabel = lastUpdateAgeSeconds === null ? 'WAITING' : `${lastUpdateAgeSeconds}s AGO`;
 
   return (
-    <div className="nexus-workspace mx-auto flex min-h-screen w-full max-w-[1800px] flex-col overflow-x-hidden p-3 sm:p-4 lg:p-6">
-      <header className="nexus-header mb-5 flex flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between lg:px-5">
+    <div className="nexusena-workspace mx-auto flex min-h-screen w-full max-w-[1800px] flex-col overflow-x-hidden p-3 sm:p-4 lg:p-6">
+      <header className="nexusena-header mb-5 flex flex-col gap-4 px-4 py-4 sm:flex-row sm:items-center sm:justify-between lg:px-5">
         <div className="flex flex-col gap-1.5">
           <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-muted-foreground">
-            NEXUS 2.0 / Industrial Lab
+            NEXUSENA 2.0 / Industrial Lab
           </p>
           <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
-            <span className="nexus-title">CHEMVIEW</span>{' '}
+            <span className="nexusena-title">CHEMVIEW</span>{' '}
             <span className="font-light text-foreground">HMI 1.0</span>
           </h1>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -199,7 +199,7 @@ export function Dashboard() {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-3 sm:justify-end lg:gap-5">
-          <div className="nexus-micro-panel flex items-center gap-3 px-3 py-1.5">
+          <div className="nexusena-micro-panel flex items-center gap-3 px-3 py-1.5">
             <div className="flex flex-col items-center">
               <span className="text-[10px] font-bold text-zinc-400 uppercase">RX</span>
               <div
@@ -259,13 +259,13 @@ export function Dashboard() {
             </span>
           </div>
           <div
-            className="nexus-brand-mark flex items-center gap-2 px-3 py-1.5"
-            aria-label="Nexus brand"
+            className="nexusena-brand-mark flex items-center gap-2 px-3 py-1.5"
+            aria-label="Nexusena brand"
           >
             <span className="text-[10px] uppercase tracking-wider text-muted-foreground">by</span>
             <Image
-              src="/nexus-logo.png"
-              alt="NEXUS"
+              src="/nexusena-logo.png"
+              alt="NEXUSENA"
               width={100}
               height={40}
               priority
@@ -457,7 +457,7 @@ export function Dashboard() {
           </div>
           <span>OPERATOR: {OPERATOR_ID}</span>
         </div>
-        <div className="nexus-footer-status flex flex-wrap gap-x-4 gap-y-1 p-2 font-mono text-[10px] uppercase text-muted-foreground">
+        <div className="nexusena-footer-status flex flex-wrap gap-x-4 gap-y-1 p-2 font-mono text-[10px] uppercase text-muted-foreground">
           <span>STATE: {systemState}</span>
           <span>INTERLOCK: {interlockActive}</span>
           <span>HEATER: {isHeaterOn ? 'ON' : 'OFF'}</span>

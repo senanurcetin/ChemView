@@ -27,7 +27,7 @@ interface TrendChartProps {
 
 export function TrendChart({ title, data, color, unit, domain }: TrendChartProps) {
   return (
-    <Card className="nexus-chart-panel h-full border backdrop-blur-sm">
+    <Card className="nexusena-chart-panel h-full border backdrop-blur-sm">
       <CardHeader className="py-3">
         <CardTitle className="text-sm font-semibold uppercase tracking-wider text-[#B9C5CE]">
           {title} ({unit})
