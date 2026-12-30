@@ -23,25 +23,25 @@ test.beforeEach(async ({ request }) => {
   expect((await command(request, { type: 'set_mode', manual: false })).status()).toBe(200);
 });
 
-test('NEXUS 2.0 approved identity is applied without hiding emergency controls', async ({
+test('NEXUSENA 2.0 approved identity is applied without hiding emergency controls', async ({
   page,
 }) => {
   await page.goto('/');
-  await expect(page.getByText('NEXUS 2.0 / Industrial Lab')).toBeVisible();
-  await expect(page.getByRole('img', { name: 'NEXUS' })).toBeVisible();
+  await expect(page.getByText('NEXUSENA 2.0 / Industrial Lab')).toBeVisible();
+  await expect(page.getByRole('img', { name: 'NEXUSENA' })).toBeVisible();
   await expect(page.getByRole('button', { name: /^e-stop$/i })).toBeVisible();
   const identity = await page.evaluate(() => {
     const root = getComputedStyle(document.documentElement);
-    const workspace = document.querySelector('.nexus-workspace');
-    const header = document.querySelector('.nexus-header');
+    const workspace = document.querySelector('.nexusena-workspace');
+    const header = document.querySelector('.nexusena-header');
     return {
-      midnight: root.getPropertyValue('--nexus-midnight').trim(),
-      depth: root.getPropertyValue('--nexus-depth').trim(),
-      cyan: root.getPropertyValue('--nexus-cyan').trim(),
-      blue: root.getPropertyValue('--nexus-blue').trim(),
-      lavender: root.getPropertyValue('--nexus-lavender').trim(),
-      violet: root.getPropertyValue('--nexus-violet').trim(),
-      silver: root.getPropertyValue('--nexus-silver').trim(),
+      midnight: root.getPropertyValue('--nexusena-midnight').trim(),
+      depth: root.getPropertyValue('--nexusena-depth').trim(),
+      cyan: root.getPropertyValue('--nexusena-cyan').trim(),
+      blue: root.getPropertyValue('--nexusena-blue').trim(),
+      lavender: root.getPropertyValue('--nexusena-lavender').trim(),
+      violet: root.getPropertyValue('--nexusena-violet').trim(),
+      silver: root.getPropertyValue('--nexusena-silver').trim(),
       workspace: workspace ? getComputedStyle(workspace).backgroundColor : '',
       headerSurface: header ? getComputedStyle(header).backgroundImage : '',
     };
@@ -59,7 +59,7 @@ test('NEXUS 2.0 approved identity is applied without hiding emergency controls',
   expect(identity.headerSurface).toContain('linear-gradient');
 });
 
-test('NEXUS identity and operator panels remain accessible on shorter desktops', async ({
+test('NEXUSENA identity and operator panels remain accessible on shorter desktops', async ({
   page,
   request,
 }) => {
@@ -75,7 +75,7 @@ test('NEXUS identity and operator panels remain accessible on shorter desktops',
     await page.goto('/');
     await expect(page.getByText('Gateway Active')).toBeVisible();
     await expect(page.locator('footer')).toContainText('STATE: MIXING');
-    await expect(page.getByRole('img', { name: 'NEXUS' })).toBeVisible();
+    await expect(page.getByRole('img', { name: 'NEXUSENA' })).toBeVisible();
     await expect(page.getByText('Simulated Process')).toBeVisible();
     await expect(page.getByRole('button', { name: /^e-stop$/i })).toBeVisible();
     await expect(page.getByText('System Event Audit Log')).toBeAttached();

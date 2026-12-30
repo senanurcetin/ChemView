@@ -40,25 +40,25 @@ const images = [
     'docs/assets/chemview-1366x768.png',
     1366,
     768,
-    '0ea89b4194fd5d1143c6f1b2426d33ac43a07783a2b9749d523ce583fe50b795',
+    'cd300b14d80d16cd7b6a7b0a7069dbe1f9104efcedb6d2b4fea878287970e651',
   ],
   [
     'docs/assets/chemview-dashboard.png',
     1440,
     900,
-    'f905dca5a94c3c477b00dc8456f21b68b2b1e11a192d418adf8b2d302b845342',
+    '082ff6f79c696b23830d3c76084f8400e468b7ac255f513b3f0b1ebd33478677',
   ],
   [
     'docs/assets/chemview-engineering-evidence.png',
     1440,
     900,
-    'de7405f6f67df801df473275fede552254a16e8ad3bad69c152e4544660299cd',
+    '5cec03bca1eaa7d84e75ac72750ad018fc33b37bbc8688555e8aae9f5a3b05b0',
   ],
   [
     'docs/assets/chemview-1920x1080.png',
     1920,
     1080,
-    '669685f4c7f68eb588835ed074c5b3f33e5ce8a56d2125c32b7471237b381887',
+    'e0d23b37c3cbf4fde40c651832c875c7cf12ec8a88017f445dbdc0d48c210e94',
   ],
 ];
 for (const [name, targetWidth, minHeight, expectedSha256] of images) {

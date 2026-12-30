@@ -11,8 +11,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'ChemView | NEXUS 2.0 Synthetic Mixing HMI',
-  description: 'ChemView by NEXUS — a simulated industrial mixing-process HMI and digital twin.',
+  title: 'ChemView | NEXUSENA 2.0 Synthetic Mixing HMI',
+  description: 'ChemView by NEXUSENA — a simulated industrial mixing-process HMI and digital twin.',
 };
 
 export default function RootLayout({
